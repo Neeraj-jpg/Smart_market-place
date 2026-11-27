@@ -1,0 +1,15 @@
+model,parameter,N,formula,value,assumption
+RAM,comparisons,20,3*N,60,Three predicates evaluated per record
+RAM,field_accesses,20,3*N,60,One field read per predicate
+RAM,comparisons,200,3*N,600,Same scan; no index
+RAM,comparisons,1000,3*N,3000,Linear growth with N
+External Memory,block_transfers,20,ceil(N/B) B=4,5,Contiguous records; full scan
+External Memory,block_transfers,200,ceil(N/B) B=4,50,Same block size
+External Memory,block_transfers,1000,ceil(N/B) B=4,250,Transfers grow linearly with N
+Work-Span,work,20,3*N,60,Total predicate evaluations
+Work-Span,span,20,3*ceil(N/p)+ceil(log2(p)) p=4,17,Ideal PRAM; reduction overhead included
+Work-Span,ideal_speedup,20,W/S,3.53,Upper-bound parallel speedup
+Work-Span,work,1000,3*N,3000,Work scales with N
+Work-Span,span,1000,3*ceil(N/p)+ceil(log2(p)) p=4,752,Span scales with N/p
+Work-Span,ideal_speedup,1000,W/S,3.99,Approaches p as N grows
+Cache Oblivious,block_transfers,1000,Theta(N/B),~N/B,Sequential scan is cache-oblivious optimal; B unknown to algorithm

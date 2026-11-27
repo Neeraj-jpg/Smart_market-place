@@ -1,0 +1,21 @@
+id,title,description,category,price_inr,stock,version
+P01,SwiftBook Air 13,Lightweight laptop for programming with 16GB RAM and 512GB SSD,Laptops,58990,7,1
+P02,ProBook Studio 15,Powerful laptop for video editing and software development,Laptops,79990,4,1
+P03,BudgetBook 14,Entry level laptop for students and office work,Laptops,34990,12,1
+P04,UltraSlim Notebook 13,Thin lightweight laptop for coding travel and programming,Laptops,54990,0,1
+P05,GameForge 16,High performance gaming laptop with RTX graphics,Laptops,119990,3,1
+P06,WorkMate Desktop,Compact desktop computer for office productivity,Desktops,45990,9,1
+P07,TravelLite 14,Lightweight laptop for programming with long battery life,Laptops,59990,5,1
+P08,CodePad Pro 13,Portable laptop for developers with Linux support,Laptops,62990,6,1
+P09,ZenBook Lite 14,Lightweight ultrabook for programming and business travel,Laptops,57990,8,1
+P10,OfficeBasic Laptop 15,Affordable laptop for spreadsheets and browsing,Laptops,29990,10,1
+P11,CreatorBook 16,Large screen laptop for designers and programmers,Laptops,94990,2,1
+P12,MiniPC Cube,Small form factor desktop for home office,Desktops,28990,15,1
+P13,FeatherPro 13,Lightweight laptop for programming students with fast SSD,Laptops,49990,11,1
+P14,DataStation Tower,Desktop workstation for data analysis,Desktops,89990,1,1
+P15,CampusBook 14,Reliable laptop for college assignments and coding,Laptops,41990,0,1
+P16,CloudBook Air 13,Lightweight laptop for programming and cloud development,Laptops,55990,6,1
+P17,PixelTab 11,Tablet for media consumption and note taking,Tablets,24990,20,1
+P18,PowerLite 15,Lightweight laptop for programming with Ryzen processor,Laptops,52990,4,1
+P19,ExecutiveBook 14,Premium business laptop with security features,Laptops,88990,3,1
+P20,StudyBook Go 13,Budget lightweight laptop for programming beginners,Laptops,39990,14,1
