@@ -1,6 +1,6 @@
-# MarketFlow — Smart Marketplace Prototype
+# Smart Marketplace Search and Real Time Analytics System
 
-MarketFlow is a full-stack marketplace prototype for buying and selling products. It combines a modern React + TypeScript frontend, a Spring Boot REST API, and a PostgreSQL data model. The current release delivers the **Session 1 baseline**: catalogue ingestion, exact linear scan search, correctness oracle verification, and reproducible cost-model experiments.
+Smart Marketplace Search and Real Time Analytics System is a full-stack marketplace prototype for buying and selling products. It combines a modern React + TypeScript frontend, a Spring Boot REST API, and a PostgreSQL data model. The current release delivers the **Session 1 baseline**: catalogue ingestion, exact linear scan search, correctness oracle verification, and reproducible cost-model experiments.
 
 ## Highlights
 
